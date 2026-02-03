@@ -1,0 +1,71 @@
+:root{
+  --bg:#ffffff;
+  --panel:#f6f7f9;
+  --accent:#0b6cff;
+  --muted:#666;
+  --pad:14px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+html,body,#app{height:100%;margin:0;background:var(--bg);-webkit-font-smoothing:antialiased}
+#app{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  padding:calc(var(--pad));
+  box-sizing:border-box;
+  align-items:stretch;
+  justify-content:flex-start;
+  height:100%;
+}
+
+#controls{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  justify-content:flex-end;
+}
+button{
+  min-width:44px;
+  min-height:44px;
+  padding:8px 12px;
+  border-radius:8px;
+  border:1px solid rgba(0,0,0,0.08);
+  background:linear-gradient(180deg,#fff,#fafafa);
+  color:#111;
+  font-weight:600;
+  touch-action:manipulation;
+}
+button:active{transform:translateY(1px)}
+#viewer{
+  background:var(--panel);
+  border-radius:12px;
+  padding:12px;
+  box-shadow:0 6px 18px rgba(12,20,40,0.06);
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  min-height:0; /* allow children to shrink in mobile iframe */
+}
+#status{
+  color:var(--muted);
+  font-size:14px;
+  padding:6px 8px;
+}
+pre{
+  margin:0;
+  padding:12px;
+  background:#0b1220;
+  color:#e6f3ff;
+  border-radius:10px;
+  overflow:auto;
+  font-size:13px;
+  line-height:1.4;
+  flex:1;
+  white-space:pre-wrap;
+  word-break:break-word;
+}
+@media (max-width:420px){
+  #controls{justify-content:space-between}
+  button{font-size:13px;padding:10px}
+}

